@@ -1,0 +1,6 @@
+[submodule "refs/fwber"]
+	path = refs/fwber
+	url = https://github.com/UnitedBeatsLLC/fwber.git
+[submodule "refs/bobsgameweb"]
+	path = refs/bobsgameweb
+	url = https://github.com/UnitedBeatsLLC/bobsgameweb.git

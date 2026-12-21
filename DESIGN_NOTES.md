@@ -20,7 +20,9 @@ Robert's amendment, same exchange, one word: **"optionally"**.
   from the gag.
 - **Optional, player-facing:** the bars are an optional visual mode — a
   toggle the player controls (bars on / bars off). They are not a mandatory
-  always-on treatment of the district.
+  always-on treatment of the district. *(Mechanism superseded by Robert's
+  Dec 21, 2026 implementation ruling below: the bars ship baked into
+  hyperporn variants, not as a runtime player toggle.)*
 - **The point is that they're pointless:** practically useless by design.
   Comedic, covering essentially nothing — a running visual gag and
   hellven's signature look, NOT an actual content-moderation mechanism.
@@ -54,3 +56,29 @@ Robert, same night, verbatim:
   for hellven / After Dark.
 - **Status unchanged:** design direction only; nothing is built from this
   under the Dec 20 hold.
+
+## 2026-12-21 — hellven censor: implementation ruling — baked into hyperporn variants
+
+Robert's ruling (main chat, Dec 21, 2026 ~04:09 EST), verbatim:
+
+> "the way to do hellven censor is baking them into hyperporn variants"
+
+### What it means
+
+- **Baked in, not toggled:** the hellven censor ships as pre-rendered
+  hyperporn variant files with the manga-style black bars in the image
+  itself. It is NOT a runtime player toggle or overlay.
+- **What this supersedes:** the delivery mechanism in the first entry above
+  (optional player-facing toggle). The spirit stands unchanged — bars over
+  everything, pointless by design, a gag and never the gate. Trying the
+  party "with and without censorship" now means playing the baked censored
+  variant versus the uncensored variant; the variant files are the
+  experiment surface the addendum describes.
+- **Not the gate, still:** After Dark's real 18+ DOB gate is unaffected,
+  exactly as before.
+
+### Status
+
+Method ruling only. No generation cycle runs under it: the Dec 20, 2026
+hold on new work cycles stands, and producing the censored variants waits
+for the hyperporn program's normal queue.

@@ -82,3 +82,19 @@ Robert's ruling (main chat, Dec 21, 2026 ~04:09 EST), verbatim:
 Method ruling only. No generation cycle runs under it: the Dec 20, 2026
 hold on new work cycles stands, and producing the censored variants waits
 for the hyperporn program's normal queue.
+
+### Design clarification — placement is earnest, size is the joke (Dec 21, 2026 ~06:06 EST)
+
+Robert, verbatim:
+
+> "the bars are supposed to cover nipples and vagina/penis but the joke is they are too small/thin and dont really cover anything"
+
+- **Placement:** where a censor would actually put them — over nipples and
+  genitals. The placement is earnest.
+- **Size:** comically too small and thin, so they don't really cover
+  anything. The size is the joke.
+- **Supersession:** this clarified design replaces the scattered-bars
+  reading used in the first 30-second hyperporn test (bars sprinkled over
+  foreheads, walls, and scenery). That test's placement was wrong; the
+  corrected test (hellven-censor-test-30s-v2) puts undersized bars on the
+  censor targets themselves.

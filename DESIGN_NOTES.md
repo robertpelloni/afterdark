@@ -35,3 +35,22 @@ Robert's amendment, same exchange, one word: **"optionally"**.
 Design direction only. After Dark is a staged project and the Dec 20, 2026
 hold on blanket build cycles stands — this entry records the direction;
 nothing is built from it yet.
+
+### Addendum — party variants, and the standard (Dec 21, 2026 ~00:32 EST)
+
+Robert, same night, verbatim:
+
+> "we can try the party with and without censorship various ways, maybe even the heavily actually-censored porn would still be kinda tacky or inappropriate, but its alo important to set standards that nobody is perfect and novelty is what makes existence exist"
+
+- **Party variants:** hellven party/event presentations can be tried WITH
+  and WITHOUT censorship, in various ways. The censorship modes — no bars,
+  the gag bars, heavily actually-censored — are themselves variants to
+  experiment with, not one settled answer.
+- **Robert's reservation, recorded with it:** even the heavily
+  actually-censored version would still be kinda tacky or inappropriate.
+  The experimentation doesn't launder that; it is noted, not solved.
+- **The house standard, in his words:** nobody is perfect, and novelty is
+  what makes existence exist — imperfection and novelty are the standard
+  for hellven / After Dark.
+- **Status unchanged:** design direction only; nothing is built from this
+  under the Dec 20 hold.
